@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atelier Noor – Fashion &amp; Bespoke Tailoring</title>
+<meta name="description" content="Made-to-measure suits, bridal and festive wear, cut and finished by hand.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🧵%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--bg2:#15130f;--fg:#f4ede0;--mut:#b9ae9a;--gold:#c9a45c;--line:rgba(201,164,92,.3);--glass:rgba(10,10,10,.66);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f6f0e4;--bg2:#ece3d2;--fg:#17140f;--mut:#5d5444;--gold:#86621a;--line:rgba(134,98,26,.35);--glass:rgba(246,240,228,.72)}}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:72px;height:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--fg);font:300 1rem/1.7 Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,footer{position:relative;z-index:1}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(3.2rem,10vw,8rem);letter-spacing:-.02em}
+h2{font-size:clamp(2.2rem,5vw,4rem);margin-bottom:1.2rem;max-width:16ch}
+h3{font-size:1.55rem;font-weight:600}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 14px) 5vw 14px;background:var(--glass);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.lg{font:600 1.35rem "Cormorant Garamond",serif;letter-spacing:.12em;position:relative;z-index:12}.lg b{color:var(--gold);font-weight:600}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:.8rem}
+nav li a:hover{color:var(--gold)}
+.cta{border:1px solid var(--gold);padding:8px 18px;color:var(--gold)}
+.bt{display:none;background:none;border:0;color:var(--fg);font-size:1.7rem;cursor:pointer;position:relative;z-index:12}
+@media(max-width:1240px){.bt{display:block}nav ul{display:none;position:fixed;inset:0;flex-direction:column;justify-content:center;align-items:center;background:var(--bg);font:400 2rem "Cormorant Garamond",serif;gap:22px}nav.open ul{display:flex}}
+section{display:none;padding:130px 5vw 90px;background:var(--glass);min-height:100vh;min-height:100svh}
+section.on{display:block}
+section.hero{background:transparent;align-items:center}
+section.hero.on{display:flex}
+nav li a[aria-current]{color:var(--gold)}
+.w{max-width:1120px;margin:0 auto;width:100%}
+.hero .w>*{max-width:640px}
+.ln{display:block;overflow:hidden;padding-bottom:.08em}.ln i{display:block;font-style:normal}
+.sub{color:var(--mut);font-size:1.1rem;margin:1.6rem 0 2.2rem;max-width:46ch}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 28px;border:1px solid var(--gold);background:transparent;color:var(--fg);cursor:pointer;font:500 .85rem Inter,sans-serif;letter-spacing:.06em;transition:background .25s,color .25s}
+.btn:hover{background:var(--gold);color:#0a0a0a}.btn.f{background:var(--gold);color:#0a0a0a}.btn.f:hover{background:var(--fg)}
+.lead{color:var(--mut);max-width:56ch;margin:0 0 2.4rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{border-top:1px solid var(--gold);background:linear-gradient(180deg,var(--bg2),transparent);display:flex;flex-direction:column}
+.card .sw{height:190px;display:flex;align-items:flex-end;padding:14px;background:linear-gradient(150deg,hsl(var(--h) 30% 12%),hsl(var(--h) 52% 40%));font:italic 5rem/1 "Cormorant Garamond",serif;color:rgba(255,255,255,.5)}
+.cb{padding:18px 4px 4px;display:flex;flex-direction:column;gap:10px;flex:1;align-items:flex-start}
+.cb p,.pad p{margin:0;color:var(--mut);flex:1}.pad{padding:24px 4px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;border-left:1px solid var(--gold);padding-left:20px}
+.steps li::before{content:counter(s);font:italic 2.6rem "Cormorant Garamond",serif;color:var(--gold)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));grid-auto-rows:150px;gap:12px}
+.tile{border:0;cursor:pointer;background:linear-gradient(150deg,hsl(var(--h) 30% 13%),hsl(var(--h) 55% 42%));color:var(--fg);font:italic 1.4rem "Cormorant Garamond",serif;text-align:left;padding:14px;display:flex;align-items:flex-end;transition:transform .3s}
+.tile:nth-child(3n+1){grid-row:span 2}.tile:hover{transform:scale(1.02)}
+#lb{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.92);display:none;place-items:center;padding:5vw;color:#f4ede0}
+#lb.on{display:grid}.big{width:min(560px,86vw);aspect-ratio:4/5;background:linear-gradient(150deg,hsl(var(--h) 30% 13%),hsl(var(--h) 55% 42%))}
+#lb p{font:italic 2rem "Cormorant Garamond",serif;margin:14px 0 0;text-align:center}
+#lb button{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);right:5vw;font-size:2rem;background:none;border:0;color:inherit;cursor:pointer}
+blockquote{margin:0;padding:24px 4px;border-top:1px solid var(--gold)}
+blockquote p{font:italic 1.5rem/1.35 "Cormorant Garamond",serif;margin:0 0 14px}
+blockquote footer{color:var(--mut);font-size:.85rem}
+form{display:grid;gap:14px;max-width:560px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.two{grid-template-columns:1fr}}
+label{display:grid;gap:6px;font-size:.8rem;color:var(--mut)}
+input,select,textarea{font:inherit;color:var(--fg);background:var(--bg2);border:1px solid var(--line);padding:12px;width:100%;border-radius:0}
+.msg{color:var(--gold);min-height:1.5em;margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:6vw}@media(max-width:860px){.split{grid-template-columns:1fr}}
+footer.ft{padding:36px 5vw calc(36px + env(safe-area-inset-bottom,0px));background:var(--bg);color:var(--mut);text-align:center;font-size:.85rem}
+.wa{position:fixed;right:5vw;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:9;background:#25d366;color:#07210f;font-weight:500;padding:12px 18px;border-radius:40px;font-size:.85rem}
+</style></head><body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<nav><a class="lg" href="#home">ATELIER <b>NOOR</b></a>
+<ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#collections">Collections</a></li><li><a href="#mens">Men</a></li><li><a href="#womens">Women</a></li><li><a href="#tailoring">Tailoring</a></li><li><a href="#services">Services</a></li><li><a href="#featured">Featured</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li><li><a class="cta" href="#book">Book a fitting</a></li></ul>
+<button class="bt" id="bt" aria-label="Menu" aria-expanded="false">☰</button></nav>
+<main>
+<section id="home" class="hero"><div class="w">
+<h1><span class="ln"><i>The art of</i></span><span class="ln"><i>the perfect fit</i></span></h1>
+<p class="sub r2">Suits, gowns and festive wear, cut to your measure and finished by hand in our atelier.</p>
+<div class="row r2"><a class="btn f" href="#collections">Explore collection</a><a class="btn" href="#book">Book appointment</a></div>
+</div></section>
+
+<section id="about"><div class="w"><h2 class="rv">Made for one person at a time</h2>
+<div class="grid"><div class="pad rv"><h3>Our story</h3><p>Atelier Noor began with a simple idea: clothing should be built around the person wearing it. Every garment starts with a conversation, not a size chart.</p></div>
+<div class="pad rv"><h3>Our craft</h3><p>Pattern cutting, canvas work and hand finishing stay in-house. We choose fabrics for how they drape, wear and age.</p></div>
+<div class="pad rv"><h3>Our promise</h3><p>Two fittings before delivery, and adjustments until it feels like yours.</p></div></div></div></section>
+
+<section id="collections"><div class="w"><h2 class="rv">Our collections</h2><p class="lead rv">Pick a starting point. We tailor each piece to your measurements, fabric and occasion.</p><div class="grid" id="g-col"></div></div></section>
+<section id="mens"><div class="w"><h2 class="rv">Men’s fashion</h2><div class="grid" id="g-men"></div></div></section>
+<section id="womens"><div class="w"><h2 class="rv">Women’s fashion</h2><div class="grid" id="g-wom"></div></div></section>
+
+<section id="tailoring"><div class="w"><h2 class="rv">Custom tailoring, step by step</h2><p class="lead rv">From first conversation to final fitting, you decide every detail.</p><ol class="steps" id="g-step"></ol></div></section>
+<section id="services"><div class="w"><h2 class="rv">Our services</h2><div class="grid" id="g-srv"></div></div></section>
+<section id="featured"><div class="w"><h2 class="rv">Featured designs</h2><div class="grid" id="g-feat"></div></div></section>
+<section id="gallery"><div class="w"><h2 class="rv">Our work</h2><div class="gal" id="g-gal"></div></div></section>
+<section id="reviews"><div class="w"><h2 class="rv">What clients say</h2><div class="grid" id="g-rev"></div></div></section>
+
+<section id="book"><div class="w split"><div><h2 class="rv">Book an appointment</h2><p class="lead rv">Choose a service and a time. We confirm your slot on WhatsApp.</p></div>
+<form id="bf" class="rv"><div class="two"><label>Full name<input name="name" required autocomplete="name"></label><label>Phone<input name="phone" type="tel" required autocomplete="tel"></label></div>
+<label>Service<select name="service" id="svsel" required></select></label>
+<div class="two"><label>Preferred date<input name="date" id="dt" type="date" required></label><label>Time<select name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label></div>
+<label>Notes<textarea name="notes" rows="3"></textarea></label>
+<button class="btn f" type="submit">Request appointment</button><p class="msg" id="bm" role="status"></p></form></div></section>
+
+<section id="contact"><div class="w split"><div><h2 class="rv">Contact us</h2><p class="lead rv">Questions about fabrics, timelines or a custom design? Write to us or message on WhatsApp.</p><a class="btn rv" id="wa1" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<form id="cf" class="rv"><label>Name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Message<textarea name="message" rows="4" required></textarea></label>
+<button class="btn f" type="submit">Send message</button><p class="msg" id="cm" role="status"></p></form></div></section>
+</main>
+<footer class="ft">© Atelier Noor. Made to measure.</footer>
+<a class="wa" id="wa2" href="#" target="_blank" rel="noopener">WhatsApp</a>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Gallery preview"><button aria-label="Close">×</button><div><div class="big"></div><p></p></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+<script>
+/* Replace these with the real details before going live */
+const C={wa:"923000000000",mail:"hello@example.com",endpoint:""};
+const $=s=>document.querySelector(s),hue=i=>18+(i*19)%44;
+const wa=t=>window.open("https://wa.me/"+C.wa+"?text="+encodeURIComponent(t),"_blank","noopener");
+const D={
+col:[["Signature suits","Two- and three-piece suits with hand-padded canvas."],["Bridal couture","Gowns and lehengas cut around your frame."],["Eid edit","Festive kurtas, sherwanis and luxe lawn."],["Evening wear","Silk, velvet and statement tailoring."]],
+men:[["Bespoke suit","Single or double breasted, fully made to measure."],["Sherwani","Embroidered or plain, for weddings and ceremonies."],["Waistcoat and shirt","Finish a look with fitted layers."],["Shalwar kameez","Classic cuts in fabrics you choose."]],
+wom:[["Couture gown","Draped and structured silhouettes."],["Lehenga and choli","Hand-finished detail, fitted at every fitting."],["Tailored blazer","Sharp shoulders, easy movement."],["Formal shalwar kameez","Refined cuts for work and occasions."]],
+feat:[["The Noor jacket","Our signature structured jacket."],["Midnight sherwani","Deep black with gold thread detail."],["Ivory bridal gown","Layered silk with a hand-finished hem."]],
+srv:[["Bespoke tailoring","Garments built from your measurements."],["Alterations","Resize, reshape and restore what you already own."],["Bridal and event wear","Planned around your date and your fittings."],["Fabric consultation","Choose weight, texture and colour with guidance."],["Style advice","Cut, proportion and detail, discussed with you."]],
+step:[["Consultation","Tell us the occasion, the look and the fabric you like."],["Measurements","We take detailed measurements and note your posture."],["First fitting","Try the garment in progress and refine the fit."],["Final fitting","Collect your finished piece, with adjustments if needed."]],
+gal:["Charcoal suit","Gold sherwani","Silk gown","Wedding lehenga","Linen jacket","Velvet blazer","Embroidery detail","Hand stitching"],
+rev:[["The fit was exact. I wore my suit for hours and forgot I had it on.","Client review, sample text"],["They listened first and cut second. The gown was exactly what I imagined.","Client review, sample text"],["Fast, careful alterations on a jacket I thought was lost.","Client review, sample text"]]};
+const card=(a,i)=>`<article class="card rv" style="--h:${hue(i)}"><div class="sw">${a[0][0]}</div><div class="cb"><h3>${a[0]}</h3><p>${a[1]}</p><button class="btn" data-q="${a[0]}">Enquire</button></div></article>`;
+const pad=a=>`<div class="pad rv"><h3>${a[0]}</h3><p>${a[1]}</p></div>`;
+$("#g-col").innerHTML=D.col.map(card).join("");$("#g-men").innerHTML=D.men.map(card).join("");$("#g-wom").innerHTML=D.wom.map(card).join("");$("#g-feat").innerHTML=D.feat.map(card).join("");
+$("#g-srv").innerHTML=D.srv.map(pad).join("");
+$("#g-step").innerHTML=D.step.map(a=>`<li class="rv"><h3>${a[0]}</h3><p>${a[1]}</p></li>`).join("");
+$("#g-gal").innerHTML=D.gal.map((n,i)=>`<button class="tile" style="--h:${hue(i+2)}" data-i="${i}" aria-label="View ${n}">${n}</button>`).join("");
+$("#g-rev").innerHTML=D.rev.map(a=>`<blockquote class="rv"><p>“${a[0]}”</p><footer>${a[1]}</footer></blockquote>`).join("");
+$("#svsel").innerHTML=D.srv.map(a=>`<option>${a[0]}</option>`).join("");
+$("#dt").min=new Date().toISOString().slice(0,10);
+$("#wa1").href=$("#wa2").href="https://wa.me/"+C.wa;
+
+const nav=$("nav"),bt=$("#bt");
+bt.onclick=()=>{const o=nav.classList.toggle("open");bt.setAttribute("aria-expanded",o)};
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");bt.setAttribute("aria-expanded","false")}));
+const lb=$("#lb"),closeLb=()=>lb.classList.remove("on");
+document.addEventListener("click",e=>{
+ const q=e.target.closest("[data-q]");if(q)wa("Hello Atelier Noor, I’d like to enquire about: "+q.dataset.q);
+ const t=e.target.closest(".tile");if(t){lb.querySelector(".big").style.setProperty("--h",t.style.getPropertyValue("--h"));lb.querySelector("p").textContent=D.gal[t.dataset.i];lb.classList.add("on");lb.querySelector("button").focus()}
+ if(e.target===lb||e.target.closest("#lb button"))closeLb()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeLb()});
+$("#bf").onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target));
+ wa(`Hello Atelier Noor, I’d like to book an appointment.\nName: ${d.name}\nPhone: ${d.phone}\nService: ${d.service}\nDate: ${d.date} (${d.time})\nNotes: ${d.notes||"-"}`);
+ $("#bm").textContent="Your request is ready in WhatsApp. Send it to confirm your slot."};
+$("#cf").onsubmit=async e=>{e.preventDefault();const d=Object.fromEntries(new FormData(e.target)),m=$("#cm");
+ if(C.endpoint){try{const r=await fetch(C.endpoint,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)});if(r.ok){e.target.reset();m.textContent="Thank you. Your message has been sent.";return}}catch(_){}}
+ location.href="mailto:"+C.mail+"?subject="+encodeURIComponent("Enquiry from "+d.name)+"&body="+encodeURIComponent(d.message+"\n\n"+d.name+" ("+d.email+")");
+ m.textContent="Your email app should open. You can also message us on WhatsApp."};
+
+/* Motion */
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches,mob=innerWidth<860?0:1;
+let go3d=()=>{};
+try{
+ const cv=$("#gl"),R=new THREE.WebGLRenderer({canvas:cv,alpha:true,antialias:true});
+ R.setPixelRatio(Math.min(devicePixelRatio,1.5));
+ const S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,1,.1,100);cam.position.set(0,.6,9);
+ S.add(new THREE.AmbientLight(0xffffff,.6));
+ const k=new THREE.DirectionalLight(0xffe2b0,1.1);k.position.set(4,6,5);S.add(k);
+ const pl=new THREE.PointLight(0xc9a45c,1.5,22);pl.position.set(-4,1,3);S.add(pl);
+ const G=new THREE.Group();S.add(G);
+ const gold=new THREE.MeshStandardMaterial({color:0xc9a45c,metalness:.9,roughness:.3});
+ const P=[[0,-.9],[.78,-.9],[.82,-.5],[.62,.1],[.74,.6],[.8,.95],[.64,1.25],[.22,1.45],[.17,1.7],[.17,1.8],[0,1.82]].map(a=>new THREE.Vector2(a[0],a[1]));
+ G.add(new THREE.Mesh(new THREE.LatheGeometry(P,56),new THREE.MeshStandardMaterial({color:0xe9dfc9,roughness:.65,metalness:.1})));
+ const pole=new THREE.Mesh(new THREE.CylinderGeometry(.05,.05,2.2,16),gold);pole.position.y=-2;G.add(pole);
+ const base=new THREE.Mesh(new THREE.CylinderGeometry(.9,.95,.08,48),gold);base.position.y=-3.1;G.add(base);
+ const rings=[1.7,2.2,2.7].map((r,i)=>{const m=new THREE.Mesh(new THREE.TorusGeometry(r,.012,8,140),gold);m.rotation.set(1.2+i*.5,i*.7,0);G.add(m);return m});
+ const fg=new THREE.PlaneGeometry(5,3.2,48,32),base0=fg.attributes.position.array.slice();
+ const cloth=new THREE.Mesh(fg,new THREE.MeshStandardMaterial({color:0xc9a45c,metalness:.55,roughness:.35,side:THREE.DoubleSide}));cloth.position.set(1.9,.2,-.8);cloth.rotation.y=-.5;G.add(cloth);
+ const N=260,pa=new Float32Array(N*3);for(let i=0;i<N*3;i++)pa[i]=(Math.random()-.5)*14;
+ const pg=new THREE.BufferGeometry();pg.setAttribute("position",new THREE.BufferAttribute(pa,3));
+ const dust=new THREE.Points(pg,new THREE.PointsMaterial({color:0xc9a45c,size:.04,transparent:true,opacity:.8}));S.add(dust);
+ const size=()=>{R.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();G.scale.setScalar(innerWidth<860?.62:1)};
+ size();addEventListener("resize",size);
+ G.position.x=2.4*mob;let my=0,mx=0;
+ addEventListener("pointermove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+ const frame=t=>{t*=.001;const p=fg.attributes.position;
+  for(let i=0;i<p.count;i++){const x=base0[i*3],y=base0[i*3+1];p.array[i*3+2]=Math.sin(x*1.5+t)*.28+Math.cos(y*2+t*.8)*.16}
+  p.needsUpdate=true;fg.computeVertexNormals();
+  rings.forEach((r,i)=>r.rotation.z=t*(.15+i*.08));dust.rotation.y=t*.02;
+  cam.position.x+=(mx*1.2-cam.position.x)*.04;G.rotation.x+=(my*.25-G.rotation.x)*.05;
+  cam.lookAt(0,0,0);R.render(S,cam)};
+ if(RM){frame(0)}else{R.setAnimationLoop(frame)}
+ go3d=i=>{const x=[2.4,-2.6,2.6][i%3]*mob;
+  if(RM||!window.gsap){G.position.x=x;G.rotation.y=i*1.1;return}
+  gsap.to(G.position,{x:x,duration:1.6,ease:"power3.inOut"});gsap.to(G.rotation,{y:i*1.1,duration:1.8,ease:"power3.inOut"});gsap.to(cam.position,{y:[.6,1.4,-.2][i%3],z:[9,7,9.5][i%3],duration:1.8,ease:"power2.inOut"})};
+}catch(err){console.warn("3D scene unavailable",err)}
+
+/* Page router: each hash is its own page */
+const secs=[...document.querySelectorAll("main>section")],ids=secs.map(s=>s.id),links=[...nav.querySelectorAll("a[href^='#']")];
+let first=true;
+function route(){
+ let id=location.hash.slice(1);if(!ids.includes(id))id="home";
+ const i=ids.indexOf(id),sec=secs[i],h=sec.querySelector("h1,h2");
+ secs.forEach(s=>s.classList.toggle("on",s.id===id));
+ links.forEach(a=>a.getAttribute("href")==="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+ document.title=(id==="home"?"":h.textContent+" – ")+"Atelier Noor – Fashion & Bespoke Tailoring";
+ window.scrollTo(0,0);go3d(i);
+ if(window.gsap&&!RM){
+  if(id==="home")gsap.from(".ln i",{yPercent:115,duration:1.3,stagger:.15,ease:"power4.out",delay:first?.2:0});
+  gsap.from(sec.querySelectorAll(".rv,.r2"),{opacity:0,y:30,duration:.8,stagger:.08,ease:"power3.out",delay:.15});
+ }
+ first=false;
+}
+addEventListener("hashchange",route);route();
+</script></body></html>
